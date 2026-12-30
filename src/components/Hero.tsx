@@ -24,7 +24,7 @@ export function Hero({ coin, currency, onOpen }: Props) {
               {coin.name} <span className="font-medium text-mute">{coin.symbol.toUpperCase()}</span>
             </h2>
           </div>
-          <p className="mt-5 break-words font-display text-4xl font-semibold leading-none tracking-tight sm:text-6xl">
+          <p className="mt-5 break-words font-display text-4xl font-semibold leading-none tracking-tight sm:text-6xl lg:text-5xl">
             {formatPrice(coin.current_price, currency)}
           </p>
           <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
